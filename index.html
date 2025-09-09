@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Duo Brew — Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root{
+      --bg:#0f172a;
+      --bg2:#1e293b;
+      --card:#ffffff;
+      --text:#0f172a;
+      --muted:#64748b;
+      --line:#e5e7eb;
+      --accent:#22c55e;
+      --accent2:#06b6d4;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: #f3f4f6;
+      color: var(--text);
+    }
+
+    .hero{
+      background: linear-gradient(135deg,var(--bg),var(--bg2));
+      color: #fff;
+      padding: 28px 18px 34px;
+      text-align:center;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      margin-bottom:8px;
+    }
+    .brand .logo{
+      width:42px;height:42px;border-radius:12px;
+      display:grid;place-items:center;
+      background:#111827;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25) inset;
+      font-size:22px;
+    }
+    h1{
+      font-size:32px;
+      margin:0;
+      letter-spacing:.3px;
+      font-weight:800;
+    }
+    .tag{
+      margin-top:6px;
+      font-size:13px;
+      opacity:.9;
+    }
+
+    .wrap{
+      max-width: 980px;
+      margin: -24px auto 32px;
+      padding: 0 16px;
+    }
+
+    .panel{
+      background: var(--card);
+      border:1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 12px 30px rgba(2,6,23,.06);
+    }
+
+    .meta{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-bottom:10px;
+      align-items:center;
+      justify-content:center;
+    }
+    .chip{
+      padding:6px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background:#f9fafb;
+      font-size:12px;
+      color:#111827;
+      font-weight:600;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    @media (max-width:900px){
+      .grid{grid-template-columns: repeat(2, 1fr)}
+    }
+    @media (max-width:560px){
+      .grid{grid-template-columns: 1fr}
+    }
+
+    .card{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:14px;
+      overflow:hidden;
+      transition: transform .12s ease, box-shadow .12s ease;
+    }
+    .card:hover{
+      transform: translateY(-3px);
+      box-shadow: 0 14px 28px rgba(2,6,23,.10);
+    }
+    .pic{
+      height:120px;
+      background: linear-gradient(135deg, #fef3c7,#fde68a);
+      display:grid;place-items:center;
+      font-size:40px;
+    }
+    .info{
+      padding:12px 14px 14px;
+    }
+    .row{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+    }
+    .name{
+      font-weight:700;
+    }
+    .price{
+      font-weight:800;
+      color:#065f46;
+    }
+    .meta2{
+      margin-top:6px;
+      font-size:12px;
+      color:var(--muted);
+    }
+    .btns{
+      display:flex;
+      gap:10px;
+      margin-top:10px;
+    }
+    .btn{
+      border:none;
+      padding:8px 12px;
+      border-radius:10px;
+      font-weight:700;
+      font-size:13px;
+      cursor:pointer;
+    }
+    .buy{background:var(--accent); color:#073b1a}
+    .add{background:var(--accent2); color:#062d33}
+
+    .table{
+      margin-top:16px;
+      border:1px solid var(--line);
+      border-radius:12px;
+      overflow:hidden;
+    }
+    table{
+      width:100%;
+      border-collapse:collapse;
+      background:#fff;
+    }
+    th, td{
+      padding:10px 12px;
+      border-bottom:1px solid var(--line);
+      text-align:left;
+      font-size:14px;
+    }
+    th{background:#f8fafc}
+    tr:last-child td{border-bottom:none}
+
+    .footer{
+      text-align:center;
+      color:#334155;
+      font-size:14px;
+      margin:18px 0 26px;
+    }
+
+    .link{
+      display:inline-block;
+      margin-top:10px;
+      padding:8px 14px;
+      border-radius:999px;
+      text-decoration:none;
+      background:#111827;
+      color:#fff;
+      font-weight:700;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="brand">
+      <div class="logo">☕</div>
+      <h1>Duo Brew</h1>
+    </div>
+    <div class="tag">Owner: <b>CJ Estabillo</b> • Since 2025</div>
+  </header>
+
+  <div class="wrap">
+    <section class="panel">
+      <div class="meta">
+        <span class="chip">Open: 11:00 AM – 10:00 PM</span>
+        <span class="chip">Dine-in Available</span>
+        <span class="chip">Cash • GCash</span>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="pic">🍝</div>
+          <div class="info">
+            <div class="row">
+              <div class="name">Spaghetti Carbonara</div>
+              <div class="price">₱79.99</div>
+            </div>
+            <div class="meta2">Creamy pasta with bacon bits</div>
+            <div class="btns">
+              <button class="btn buy">Buy</button>
+              <button class="btn add">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="pic">🥖</div>
+          <div class="info">
+            <div class="row">
+              <div class="name">Garlic Bread</div>
+              <div class="price">₱50.00</div>
+            </div>
+            <div class="meta2">Toasted with butter and herbs</div>
+            <div class="btns">
+              <button class="btn buy">Buy</button>
+              <button class="btn add">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="pic">🥗</div>
+          <div class="info">
+            <div class="row">
+              <div class="name">Caesar Salad</div>
+              <div class="price">₱150.00</div>
+            </div>
+            <div class="meta2">Romaine, croutons, parmesan</div>
+            <div class="btns">
+              <button class="btn buy">Buy</button>
+              <button class="btn add">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="pic">🧊</div>
+          <div class="info">
+            <div class="row">
+              <div class="name">Iced Tea</div>
+              <div class="price">₱30.00</div>
+            </div>
+            <div class="meta2">Chilled and refreshing</div>
+            <div class="btns">
+              <button class="btn buy">Buy</button>
+              <button class="btn add">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="pic">💧</div>
+          <div class="info">
+            <div class="row">
+              <div class="name">Sparkling Water</div>
+              <div class="price">₱20.00</div>
+            </div>
+            <div class="meta2">Light fizz, zero sugar</div>
+            <div class="btns">
+              <button class="btn buy">Buy</button>
+              <button class="btn add">Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="pic">📦</div>
+          <div class="info">
+            <div class="row">
+              <div class="name">Combo (Pasta + Drink)</div>
+              <div class="price">₱99.00</div>
+            </div>
+            <div class="meta2">Student pick</div>
+            <div class="btns">
+              <button class="btn buy">Buy</button>
+              <button class="btn add">Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="table">
+        <table>
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Type</th>
+              <th>Price (₱)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Spaghetti Carbonara</td><td>Food</td><td>79.99</td></tr>
+            <tr><td>Garlic Bread</td><td>Food</td><td>50.00</td></tr>
+            <tr><td>Caesar Salad</td><td>Food</td><td>150.00</td></tr>
+            <tr><td>Iced Tea</td><td>Drink</td><td>30.00</td></tr>
+            <tr><td>Sparkling Water</td><td>Drink</td><td>20.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="text-align:center;margin-top:16px;">
+        <a class="link" href="main.py">Open Python Program (main.py)</a>
+      </div>
+    </section>
+
+    <div class="footer">
+      © Duo Brew • ICT Seatwork • Grade 10
+    </div>
+  </div>
+</body>
+</html>
